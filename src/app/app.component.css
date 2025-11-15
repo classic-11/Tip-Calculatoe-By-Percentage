@@ -1,0 +1,14 @@
+.hdr{
+  background:#ffffff;
+  border-bottom:1px solid #e4e4ef;
+}
+
+.brand{
+  display:inline-block;
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: .3px;
+  color: var(--brand);
+  margin: 16px 0;
+  text-shadow: 0 1px 0 rgba(0,0,0,.06);
+}

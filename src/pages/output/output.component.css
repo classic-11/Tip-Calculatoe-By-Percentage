@@ -1,0 +1,5 @@
+/* stylelint-disable */
+:host { display: block; margin: 20px; }
+h2 { margin-bottom: 12px; }
+button { margin-top: 16px; }
+/* stylelint-enable */

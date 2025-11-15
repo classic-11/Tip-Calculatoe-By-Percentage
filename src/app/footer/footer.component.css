@@ -1,0 +1,5 @@
+.ftr{
+  background: var(--brand);
+  border-top: 2px solid var(--brand-ink);
+  margin-top: 28px;
+}

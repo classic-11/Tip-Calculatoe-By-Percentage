@@ -1,0 +1,21 @@
+<h2>Output</h2>
+
+<div class="output-wrap">
+  <div class="output-row">
+    <div>
+      <h3>Entered</h3>
+      <p><strong>Service cost:</strong> {{ input.serviceCost | currency }}</p>
+      <p><strong>Quality:</strong> {{ input.quality }}</p>
+      <p><strong>Round up:</strong> {{ input.roundUp ? 'Yes' : 'No' }}</p>
+    </div>
+    <div>
+      <h3>Result</h3>
+      <p><strong>Tip:</strong> {{ result.tipAmount | currency }}</p>
+      <p><strong>Total:</strong> {{ result.totalAmount | currency }}</p>
+    </div>
+  </div>
+
+  <p style="margin-top:16px">
+    Back to Input: <a routerLink="/input">/input</a>
+  </p>
+</div>

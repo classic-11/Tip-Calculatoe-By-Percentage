@@ -1,0 +1,43 @@
+@import "@angular/material/prebuilt-themes/indigo-pink.css";
+
+/* brand colors */
+:root{
+  --brand: #e91e63;        /* still pink for toolbar/footer */
+  --brand-ink:#ad1457;
+  --brand-blue: #1e40af;    /* deep blue for header title */
+  --surface:#f7f7fb;
+  --text:#222;
+}
+
+
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: Roboto, Arial, sans-serif;
+  background: var(--surface);
+  color: var(--text);
+}
+
+.container{max-width: 980px; margin: 24px auto; padding: 0 16px;}
+.spacer{flex:1 1 auto}
+
+.mat-toolbar.mat-primary{ background: var(--brand); color:#fff; }
+
+/* Header */
+h1.brand{
+  margin: 16px 0 8px 16px;
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--brand);
+}
+
+/* form layout */
+.section{padding: 24px 0; border-bottom: 1px solid #ece8ee;}
+.section:last-child{border-bottom:none}
+.row{display:grid; gap:16px; grid-template-columns: 320px 1fr;}
+@media (max-width: 720px){ .row{grid-template-columns:1fr;}}
+
+/* Output layout (no card) */
+.output-wrap{background:#fff;border:1px solid #e9e9f3;border-radius:8px;padding:20px}
+.output-row{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media (max-width: 720px){ .output-row{grid-template-columns:1fr;} }
